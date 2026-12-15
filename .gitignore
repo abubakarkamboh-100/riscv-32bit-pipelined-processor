@@ -1,0 +1,23 @@
+# Vivado generated files and directories
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.str
+
+# Vivado logs and journals
+vivado*.jou
+vivado*.log
+*.backup.jou
+*.backup.log
+xvlog.log
+xvlog.pb
+xelab.log
+xelab.pb
+xsim.log
+xsim.dir/
+webtalk*.jou
+webtalk*.log
